@@ -1,6 +1,6 @@
 name = "YabloParadox"
 version = "0.1.0"
-defaultTargets = ["yabloparadox"]
+defaultTargets = ["YabloParadox"]
 
 [[lean_lib]]
 name = "YabloParadox"
