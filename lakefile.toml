@@ -1,0 +1,11 @@
+name = "YabloParadox"
+version = "0.1.0"
+defaultTargets = ["yabloparadox"]
+
+[[lean_lib]]
+name = "YabloParadox"
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation"
+rev = "master"

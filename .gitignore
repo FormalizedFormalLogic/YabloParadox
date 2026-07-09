@@ -1,0 +1,19 @@
+# Lake
+.lake
+
+# Env
+.envrc
+
+# VSCode
+.vscode/settings.json
+
+# Claude
+CLAUDE.local.md
+.claude/scheduled_tasks.lock
+
+# Notes
+.notes
+
+# Import graph
+import_graph.png
+import_graph.pdf
